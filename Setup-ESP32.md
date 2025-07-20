@@ -1,4 +1,3 @@
-# Setup ESP32
 This guide should help you set up the ESP board for programming the E-ink display with the code provided by this repo.
 
 ## 1. Install Arduino IDE
