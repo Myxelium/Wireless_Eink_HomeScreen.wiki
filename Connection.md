@@ -1,3 +1,5 @@
+Previous Step: [Setup ESP32](https://github.com/Myxelium/Wireless_Eink_HomeScreen/wiki/Setup-ESP32)
+
 Make sure you connect the ESP32 and the EINK screen like this:
 
 <img width="600" height="450" alt="image" src="https://github.com/user-attachments/assets/f83f1f9f-534c-4aee-aa22-2572b7849027" />
