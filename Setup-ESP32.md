@@ -86,3 +86,5 @@ This guide should help you set up the ESP board for programming the E-ink displa
 | 6    | Choose board, port, and upload a demo   |
 | 7    | Run Bluetooth/WiFi demo                 |
 | 8    | Use troubleshooting tips if needed      |
+
+[Next Step -> Connection](https://github.com/Myxelium/Wireless_Eink_HomeScreen/wiki/Setup-ESP32)
