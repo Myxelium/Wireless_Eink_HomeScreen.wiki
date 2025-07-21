@@ -13,4 +13,4 @@ So I've written some pages with guides to make it as painless as possible.
 
 ---
 
-### NEXT PAGE: [HomeApi Setup](./homeapi-setup)
+### Next Page: [HomeApi Setup](./homeapi-setup)
