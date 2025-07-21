@@ -10,3 +10,7 @@ So I've written some pages with guides to make it as painless as possible.
   * [ESP32 Connection](./connection)
 - [Extra](#extra)
   * [Change Public Transport Api](./change-public-transport-api)
+
+---
+
+### NEXT PAGE: [HomeApi Setup](./homeapi-setup)
