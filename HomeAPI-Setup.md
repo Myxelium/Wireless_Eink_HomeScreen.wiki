@@ -164,4 +164,4 @@ You can use a browser for GET endpoints or tools like [Postman](https://www.post
 
 ---
 
-### Next Page: [Setup ESP32](https://github.com/Myxelium/Wireless_Eink_HomeScreen/wiki/setup-esp32)
+### Next Page: [Setup ESP32](./setup-esp32)
