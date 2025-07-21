@@ -89,4 +89,4 @@ This guide should help you set up the ESP board for programming the E-ink displa
 
 ---
 
-### Next Page: [Connection](https://github.com/Myxelium/Wireless_Eink_HomeScreen/wiki/Setup-ESP32)
+### Next Page: [Connection](./Connection)
