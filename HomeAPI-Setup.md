@@ -11,7 +11,7 @@ $\color{Red}{\textsf{YOU WILL HAVE TO DISABLE IT OR REPLACE IT IF YOU DON'T LIVE
 
 ## Step 1: Download & Extract
 
-1. **[Download](https://github.com/Myxelium/Wireless_Eink_HomeScreen/releases)** the zip file called ```HomeScreen_Build_vX.X.X.zip``` to your computer. Pick the newest version.
+1. **[Download](https://github.com/Myxelium/Wireless_Eink_HomeScreen/releases)** the zip file called ```HomeScreen_Build_vX.X.X.zip``` to your computer. Pick the newest version, you might have to expand ``Assets`` tab.
 2. **Extract** the zip file to a folder, e.g., `C:\HomeApi` or your Desktop.
 
 ---
