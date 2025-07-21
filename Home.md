@@ -4,7 +4,7 @@ The point of this wiki is to help as many people get started with their project!
 
 So I've written some pages with guides to make it as painless as possible.
 
-- [Home]#home)
+- [Home](#home)
   * [HomeApi Setup](./homeapi-setup)
   * [Setup ESP32](./setup-esp32)
   * [ESP32 Connection](./esp32-connection)
