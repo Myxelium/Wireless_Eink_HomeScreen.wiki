@@ -163,3 +163,5 @@ You can use a browser for GET endpoints or tools like [Postman](https://www.post
 - [Official .NET Docs](https://learn.microsoft.com/dotnet/core/)
 
 ---
+
+### Next Page: [Setup ESP32](https://github.com/Myxelium/Wireless_Eink_HomeScreen/wiki/setup-esp32)
